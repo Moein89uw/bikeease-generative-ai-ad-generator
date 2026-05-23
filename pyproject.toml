@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bikeease-ad-generator"
+version = "0.1.0"
+description = "A reproducible Generative AI advertisement generator for BikeEase rental campaigns."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Moein Khaloei"}]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3"
+]
+
+[project.optional-dependencies]
+llm = [
+    "transformers>=4.40",
+    "torch>=2.0",
+    "accelerate>=0.27",
+    "langchain>=0.2",
+    "langchain-huggingface>=0.0.3"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local model caches and large artifacts
+models/
+model_cache/
+.cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+
+# Local generated outputs can be regenerated
+outputs/tmp/
+outputs/manual_runs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

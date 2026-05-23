@@ -1,0 +1,3 @@
+engine,model,prompt_type,relevance,promotion,cta,tone,structure,penalty,overall
+demo,deterministic_demo,tuned,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+demo,deterministic_demo,baseline,0.9166666666666666,1.0,1.0,1.0,0.10000000000000002,0.0,0.84

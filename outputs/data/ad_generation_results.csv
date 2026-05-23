@@ -1,0 +1,13 @@
+engine,model,prompt_type,campaign_id,bike_name,ad_text,quality_flags,relevance,promotion,cta,tone,structure,penalty,overall
+demo,deterministic_demo,baseline,1,CityCruze 7,"Ride smarter with BikeEase and the CityCruze 7. This urban commuter e-bike is built for daily commuters and students with long battery range, lightweight frame, integrated lights, smooth pedal assist. Enjoy 15% off weekend rentals and Book your ride today.",none,1.0,1.0,1.0,1.0,0.1,0.0,0.865
+demo,deterministic_demo,tuned,1,CityCruze 7,"Headline: Make Every Ride Easier with the CityCruze 7
+Body: Designed for daily commuters and students, this urban commuter e-bike brings long battery range, lightweight frame, integrated lights, smooth pedal assist into a eco-friendly city mobility experience. For a limited time, BikeEase is offering 15% off weekend rentals, so riders can move through the city with more comfort, flexibility, and confidence.
+CTA: Book your ride today.",none,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+demo,deterministic_demo,baseline,2,TrailBlaze X,"Ride smarter with BikeEase and the TrailBlaze X. This mountain bike is built for adventure riders and weekend explorers with all-terrain tires, front suspension, durable frame, responsive handling. Enjoy rent for 2 days and get the 3rd day free and Reserve your next adventure now.",none,1.0,1.0,1.0,1.0,0.1,0.0,0.865
+demo,deterministic_demo,tuned,2,TrailBlaze X,"Headline: Make Every Ride Easier with the TrailBlaze X
+Body: Designed for adventure riders and weekend explorers, this mountain bike brings all-terrain tires, front suspension, durable frame, responsive handling into a weekend adventure experience. For a limited time, BikeEase is offering rent for 2 days and get the 3rd day free, so riders can move through the city with more comfort, flexibility, and confidence.
+CTA: Reserve your next adventure now.",none,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+demo,deterministic_demo,baseline,3,EasyGlide Mini,"Ride smarter with BikeEase and the EasyGlide Mini. This compact city bike is built for tourists and casual riders with step-through frame, adjustable seat, basket, easy handling. Enjoy 10% off first-time rentals and Start exploring with BikeEase.",none,0.75,1.0,1.0,1.0,0.1,0.0,0.79
+demo,deterministic_demo,tuned,3,EasyGlide Mini,"Headline: Make Every Ride Easier with the EasyGlide Mini
+Body: Designed for tourists and casual riders, this compact city bike brings step-through frame, adjustable seat, basket, easy handling into a simple sightseeing experience. For a limited time, BikeEase is offering 10% off first-time rentals, so riders can move through the city with more comfort, flexibility, and confidence.
+CTA: Start exploring with BikeEase.",none,1.0,1.0,1.0,1.0,1.0,0.0,1.0
